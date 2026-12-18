@@ -1,0 +1,15 @@
+{
+  "name": "gemini-subagent-mcp",
+  "version": "1.0.0",
+  "description": "Local MCP server wrapping Gemini web task interface as a high-weight background subagent",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "login": "node src/login.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "playwright": "^1.52.0"
+  }
+}
